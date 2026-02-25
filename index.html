@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bus Pass Application</title>
+</head>
+
+<body>
+    <h1>TELANGANA STATE ROAD TRANSPORT CORPORATION</h1>
+    <h2>GENERAL BUS PASS APPLICATION</h2>
+
+    <form method="post" >
+        <fieldset>
+            <legend>Applicant Details</legend>
+            <label for="fname">Name:</label>
+            <input type="text" name="fname" id="fname" maxlength="20" required>
+
+            <label for="gname">Father's/Guardian's Name:</label>
+            <input type="text" name="gname" id="gname"><br><br>
+
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="dob" id="dob">
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female<br><br>
+
+            <label for="age">Age as on:</label>
+            <input type="number" name="age" id="age">
+
+            <label for="aadhar">Aadhaar No:</label>
+            <input type="tel" name="aadhar" id="aadhar"><br><br>
+
+            <label for="whatsapp">WhatsApp No:</label>
+            <input type="tel" name="whatsapp" id="whatsapp">
+
+            <label for="email">E-mail Id:</label>
+            <input type="email" name="email" id="email"><br><br>
+
+            <label for="photo">Photo:</label>
+            <input type="file" name="photo" id="photo"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Residential Address Details</legend>
+            <label for="address">Applicant's Address:</label>
+            <textarea name="address" id="address" cols="20" rows="3"></textarea>
+
+            <label for="district">District:</label>
+            <select name="district" id="district">
+                <option value="Siddipet">Siddipet</option>
+                <option value="Karimnagar">Karimnagar</option>
+                <option value="Sircilla">Sircilla</option>
+                <option value="Medak">Medak</option>
+                <option value="Kamareddy">Kamareddy</option>
+            </select><br><br>
+
+            <label for="mandal">Mandal:</label>
+            <select name="mandal" id="mandal">
+                <option value="Siddipet Urban">Siddipet Urban</option>
+                <option value="Kondapak">Kondapak</option>
+                <option value="Husnabad">Husnabad</option>
+                <option value="Gajwel">Gajwel</option>
+                <option value="Dubbak">Dubbak</option>
+            </select>
+
+            <label for="village">Village:</label>
+            <select name="village" id="village">
+                <option value="Burugupalle">Burugupalle</option>
+                <option value="Irkode">Irkode</option>
+                <option value="Chinnagundavelli">Chinnagundavelli</option>
+                <option value="Ponnala">Ponnala</option>
+            </select><br><br>
+
+            <label for="pincode">Pincode:</label>
+            <input type="tel" name="pincode" id="pincode"><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Pass Type Details</legend>
+            <label for="city">City:</label>
+            <select name="city" id="city">
+                <option value="Siddipet">Siddipet</option>
+                <option value="Hyderabad">Hyderabad</option>
+                <option value="Karimnagar">Karimnagar</option>
+            </select><br><br>
+
+            <label for="passType">Pass Type:</label>
+            <select name="passType" id="passType">
+                <option value="">---Select---</option>
+                <option value="GENERAL METRO">GENERAL METRO</option>
+                <option value="GENERAL BUS">GENERAL BUS</option>
+                <option value="ORDINARY PASS">ORDINARY PASS</option>
+            </select>
+        </fieldset>
+
+        <fieldset>
+            <legend>Mode Of Payment & Pass Collection</legend>
+            <label for="paymentMode">Payment Mode:</label>
+            <select name="paymentMode" id="paymentMode">
+                <option value="">---Select---</option>
+                <option value="Counter">Payment at Counter</option>
+            </select><br><br>
+
+            <label for="deliveryMode">Pass Delivery Mode:</label>
+            <select name="deliveryMode" id="deliveryMode">
+                <option value="">---Select---</option>
+                <option value="Counter">At Counter</option>
+            </select><br><br>
+
+            <label for="center">Center at which you want to collect pass:</label>
+            <select name="center" id="center">
+                <option value="">---Select---</option>
+                <option value="RTC JBS--HYD">RTC JBS--HYD</option>
+                <option value="RTC KPHB--HYD">RTC KPHB--HYD</option>
+            </select>
+        </fieldset>
+
+        
+            <legend>CAPTCHA Verification</legend>
+            <div style="background:#e74c3c; font-weight:bold; padding:10px; display:inline-block;">
+                Ne5APx
+            </div>
+            <input type="text" name="captcha" placeholder="Enter CAPTCHA">
+            <button type="button">Refresh CAPTCHA</button>
+        
+
+        <br><br>
+        <button>Submit</button>
+    
+    </form>
+</body>
+
+</html>
